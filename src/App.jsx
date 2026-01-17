@@ -4,6 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import GameBoard from './components/GameBoard.jsx'
 import Players from './components/Players.jsx'
+import Dice from './components/Dice.jsx'
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
     <div className='flex w-full h-full justify-center p-4 bg-red-200 z-[-1]'>
       <Players />
       <GameBoard />
+      <Dice />
     </div>
   )
 }
